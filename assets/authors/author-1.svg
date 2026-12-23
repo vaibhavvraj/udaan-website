@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Portrait avatar for Aarav Verma">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0ECFF"/>
+      <stop offset="100%" stop-color="#DDF7E4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="60" fill="url(#bg1)"/>
+  <path d="M24 114c4-22 18-32 36-32s32 10 36 32" fill="#2347A6"/>
+  <path d="M46 82c4 7 10 10 14 10s10-3 14-10" fill="#162B63" opacity="0.22"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#E8B994"/>
+  <circle cx="60" cy="50" r="22" fill="#F2C8A4"/>
+  <path d="M38 47c0-15 10-25 23-25 13 0 21 9 21 23-5-6-12-9-22-9-9 0-16 4-22 11z" fill="#1E293B"/>
+  <circle cx="52" cy="51" r="2.2" fill="#162B63"/>
+  <circle cx="68" cy="51" r="2.2" fill="#162B63"/>
+  <path d="M53 60c4 3.5 10 3.5 14 0" fill="none" stroke="#9A5B42" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

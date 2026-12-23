@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Portrait avatar for Rohan Mishra">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="60" fill="url(#bg2)"/>
+  <path d="M24 114c4-22 18-32 36-32s32 10 36 32" fill="#162B63"/>
+  <path d="M47 84l13 11 13-11" fill="none" stroke="#8AD89C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#DDA982"/>
+  <circle cx="60" cy="50" r="22" fill="#E8B792"/>
+  <path d="M38 48c-1-16 10-26 22-26 14 0 22 10 22 25-4-7-12-10-21-10-10 0-17 4-23 11z" fill="#0F172A"/>
+  <rect x="44" y="46" width="13" height="10" rx="4" fill="none" stroke="#162B63" stroke-width="2"/>
+  <rect x="63" y="46" width="13" height="10" rx="4" fill="none" stroke="#162B63" stroke-width="2"/>
+  <line x1="57" y1="50" x2="63" y2="50" stroke="#162B63" stroke-width="2"/>
+  <circle cx="50.5" cy="51" r="1.9" fill="#162B63"/>
+  <circle cx="69.5" cy="51" r="1.9" fill="#162B63"/>
+  <path d="M54 60c4 3 8 3 12 0" fill="none" stroke="#8D513A" stroke-width="2.3" stroke-linecap="round"/>
+</svg>
